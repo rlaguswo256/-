@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+
+<!-- 🔵 카카오톡 썸네일 설정(Open Graph) -->
+<meta property="og:title" content="2025년 빛고을 직업교육 혁신지구 협력위원회">
+<meta property="og:description" content="2025년 빛고을 직업교육 혁신지구 협력위원회 행사 사진">
+<meta property="og:image" content="https://i.postimg.cc/Cdcq1Gyg/image.jpg">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://enews.gen.go.kr/v5/?sid=25&wbb=md:view;uid:49984;">
+
+<!-- 🔵 리다이렉트: 페이지 로드 즉시 기존 URL로 이동 -->
+<meta http-equiv="refresh" content="0; url=https://enews.gen.go.kr/v5/?sid=25&wbb=md:view;uid:49984;">
+<title>빛고을 혁신지구 협력위원회</title>
+</head>
+
+<body>
+  <p>잠시 후 이동합니다...</p>
+  <script>
+    // 자바스크립트 리다이렉트(백업용)
+    window.location.href = "https://enews.gen.go.kr/v5/?sid=25&wbb=md:view;uid:49984;";
+  </script>
+</body>
+</html>
